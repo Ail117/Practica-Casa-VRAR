@@ -1,100 +1,55 @@
-# \# Práctica de Realidad Virtual y Aumentada
+# Práctica de Realidad Virtual y Aumentada
+Instituto Politécnico Nacional
 
-# 
+Escuela Superior de Cómputo
+**Alumno:** Ailton David Díaz Castañares
+## Descripción
+Práctica de casa desarrollada en Unity.
+La casa cuenta con cocina, habitación, baño, pasillo,
 
-# Instituto Politécnico Nacional
+cochera y azotea.
+## Funcionalidades
+- Movimiento en primera persona.
 
-# Escuela Superior de Cómputo
+- Colisiones con el entorno.
 
-# 
+- Encendido y apagado de luces.
 
-# \*\*Alumno:\*\* Ailton David Díaz Castañares
+- Canvas de interacción.
 
-# 
+- Sonido de pasos.
 
-# \## Descripción
+- Sonido de interruptores.
 
-# 
+- Audio espacial 3D.
 
-# Práctica de casa desarrollada en Unity.
+- Superficie reflectante mediante Reflection Probe.
 
-# 
+- Modelos FBX realizados en Autodesk 3ds Max.
+## Controles
+- WASD: movimiento.
 
-# La casa cuenta con cocina, habitación, baño, pasillo,
+- Ratón: movimiento de cámara.
 
-# cochera y azotea.
+- L: encender o apagar luces.
 
-# 
+- Esc: liberar el cursor.
+## Ejecución
+Abrir el proyecto con Unity 6000.6.10f1.
+Abrir la escena:
 
-# \## Funcionalidades
+Assets/PracticaCasa/Scenes/CasaPractica.unity
+Presionar Play.
+## Tecnologías y recursos
+- Unity.
 
-# 
+- C#.
 
-# \- Movimiento en primera persona.
+- Autodesk 3ds Max.
 
-# \- Colisiones con el entorno.
+- New Input System.
 
-# \- Encendido y apagado de luces.
+- Efectos de sonido descargados de Pixabay.
 
-# \- Canvas de interacción.
-
-# \- Sonido de pasos.
-
-# \- Sonido de interruptores.
-
-# \- Audio espacial 3D.
-
-# \- Superficie reflectante mediante Reflection Probe.
-
-# \- Modelos FBX realizados en Autodesk 3ds Max.
-
-# 
-
-# \## Controles
-
-# 
-
-# \- WASD: movimiento.
-
-# \- Ratón: movimiento de cámara.
-
-# \- L: encender o apagar luces.
-
-# \- Esc: liberar el cursor.
-
-# 
-
-# \## Ejecución
-
-# 
-
-# Abrir el proyecto con Unity 6000.6.10f1.
-
-# 
-
-# Abrir la escena:
-
-# Assets/PracticaCasa/Scenes/CasaPractica.unity
-
-# 
-
-# Presionar Play.
-
-# 
-
-# \## Tecnologías y recursos
-
-# 
-
-# \- Unity.
-
-# \- C#.
-
-# \- Autodesk 3ds Max.
-
-# \- New Input System.
-
-# \- Efectos de sonido descargados de Pixabay.
-
-# \- Scripts de interacción adaptados del material de clase.
+- Scripts de interacción adaptados del material de clase.
 
